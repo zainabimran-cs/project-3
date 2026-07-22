@@ -1,0 +1,20 @@
+body {
+  overflow-x: hidden;
+}
+
+html {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-link:hover {
+  color: white !important;
+}
+
+.btn:hover {
+  border: none !important;
+  /* background-color: brown !important; */
+}
+
+.white-shadow {
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.8) !important;
+}

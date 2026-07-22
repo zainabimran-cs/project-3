@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrapproject.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container-fluid p-0 m-0 ">
+        <div id="top"
+            class="container-fluid py-lg-1 pb-2 position-absolute top-0 start-0 w-100 z-3 border-md-bottom border-light d-none d-lg-block ">
+            <div class="row align-items-center">
+                <!-- Left side: Email and phone -->
+                <div class="col-sm-12 col-md-6 mb-lg-0 px-5">
+                    <p class="mb-0">
+                        <i class="fa fa-envelope me-1"></i> foody@gmail.com
+                        &nbsp;&nbsp;
+                        <i class="fa fa-phone me-1"></i> 0300 1234567
+                    </p>
+                </div>
+                <!-- Right side: Social icons -->
+                <div class="d-none d-md-block  col-md-6 text-end mb-lg-0 px-5">
+                    <a href="#" class="text-black me-3"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="text-black me-3"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="text-black me-3"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="text-black me-3"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <hr class="w-100">
+        </div>
+
+        <nav class="navbar navbar-expand-md  position-absolute start-0 w-100 z-3 p-lg-2  m-0 mt-lg-5 ">
+            <div class="container-fluid px-5 ">
+                <a class="navbar-brand fw-bolder p-0" href="#">
+                    <h1><span style="color: rgb(8, 241, 59);">F</span><span
+                            style="color: rgb(244, 68, 15);">OO</span><span style="color: rgb(8, 241, 59);">DY</span>
+                    </h1>
+                </a>
+
+                <!-- Toggle Button (for mobile) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav me-auto mt-1 mt-lg-0 justify-content-end w-100">
+                        <li class="nav-item"><a class="nav-link active" href="#" aria-current="page">Home<span
+                                    class="visually-hidden">(current)</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Products</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="dropdownId" data-bs-toggle="dropdown"
+                                aria-haspopup="true" aria-expanded="false">Pages</a>
+                            <div class="dropdown-menu" aria-labelledby="dropdownId">
+                                <a class="dropdown-item" href="#">Action 1</a>
+                                <a class="dropdown-item" href="#">Action 2</a>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact us</a>
+                        </li>
+                        <li class="mt-2 mx-3">
+                            <i class="fa-solid fa-user bg-white rounded-circle p-1 me-4 "></i>
+                            <i class="fa-solid fa-search bg-white rounded-circle p-1 me-4"></i>
+                            <i class="fa-solid fa-message bg-white rounded-circle p-1"></i>
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+        </nav>
+
+        <div id="carouselId" class="carousel slide position-relative" data-bs-ride="carousel">
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active ">
+                    <img src="img/carousel-1.jpg" class="w-100  d-block" alt="First slide" />
+
+                    <div class=" carousel-caption d-flex justify-content-center align-items-start flex-column h-100">
+                        <h1 class="fw-bold text-start text-dark pt-5 mb-lg-5">Organic Food Is Good<br>For Health</h1>
+                        <div>
+                            <a href="#" class="btn btn-success rounded-5 py-2 px-4 me-2">Shop Now</a>
+                            <a href="#" class="btn btn-danger rounded-5 py-2 px-4">Service</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carousel-2.jpg" class="w-100 d-block" alt="Second slide" />
+                    <div class="carousel-caption d-flex justify-content-center align-items-start flex-column h-100">
+                        <h1 class="fw-bold text-start text-dark pt-5 mb-lg-5">Organic Food Is Good<br>For Health</h1>
+                        <div>
+                            <a href="#" class="btn btn-success rounded-5 py-2 px-4 me-2">Shop Now</a>
+                            <a href="#" class="btn btn-danger rounded-5 py-2 px-4">Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev " type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-success rounded-circle p-3 " aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-success rounded-circle p-3 " aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="d-none d-md-block col-md-6">
+                    <div class=" text-end  my-lg-5 my-md-3 ">
+                        <img src="img/about.jpg" alt="img" class="my-md-3 w-75">
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 ">
+                    <div class="my-sm-4 my-md-3 ps-lg-2 pe-lg-5 mt-lg-5 p-md-1 p-sm-1 text-start">
+                        <h1>Best Organic Fruits And vegetables</h1>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime ipsum explicabo alias
+                            mollitia
+                            nobis soluta asperiores harum ex nihil dignissimos rerum voluptatem est, ipit sed sapiente.
+                        </p>
+                        <ul class="list-unstyled d-none d-lg-block">
+                            <li class="mb-2"> <i class="fa-solid fa-check me-3" style="color: greenyellow;"></i>soluta
+                                asperiores harum dolor sit amet harum exgh nihil </li>
+                            <li class="mb-2"> <i class="fa-solid fa-check me-3" style="color: greenyellow;"></i>soluta
+                                asperiores harum dolor sit amet </li>
+                            <li class="mb-2"> <i class="fa-solid fa-check me-3" style="color: greenyellow;"></i>soluta
+                                asperiores harum dolor sit amet harum exgh </li>
+                        </ul>
+                        <button type="button" class="btn btn-success rounded-5 px-4 mb-sm-3 mt-2">
+                            Shop Now
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid bg-success-subtle p-sm-2 p-lg-5">
+            <div class="text-center my-3">
+                <h1>Our Features</h1>
+                <p class="px-5 mx-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Error eos laboriosam
+                    temporibus nobis tenetur sapiente cumque eius eaque odio quam repudiandae?</p>
+            </div>
+            <div class="row justify-content-center align-items-center  py-3 px-5">
+                <div class="col-12 col-md-4 ">
+                    <div class="card text-center px-2 py-3 mb-sm-4">
+                        <img class="card-img-top w-25 mx-auto d-block mt-2 bg-success-subtle " src="img/icon-1.png"
+                            alt="Title" />
+                        <div class="card-body">
+                            <h4 class="card-title">Natural Process</h4>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus earum
+                                suscipit assum ndfwi</p>
+                            <button type="button"
+                                class="btn bg-transparent border-2 rounded-5 text-success border-success">
+                                Shop Now
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 ">
+                    <div class="card text-center px-2 py-3  mb-sm-4">
+                        <img class="card-img-top w-25 mx-auto d-block mt-2 bg-success-subtle " src="img/icon-2.png"
+                            alt="Title" />
+                        <div class="card-body">
+                            <h4 class="card-title">Organic Products</h4>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus earum
+                                suscipit assum ndfwi</p>
+                            <button type="button"
+                                class="btn bg-transparent border-2 rounded-5 text-success border-success">
+                                Shop Now
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card text-center px-2 py-3  mb-sm-4 ">
+                        <img class="card-img-top w-25 mx-auto d-block mt-2 bg-success-subtle " src="img/icon-3.png"
+                            alt="Title" />
+                        <div class="card-body">
+                            <h4 class="card-title">Biologically Safe</h4>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus earum
+                                suscipit assum ndfwie!</p>
+                            <button type="button"
+                                class="btn bg-transparent border-2 rounded-5 text-success border-success">
+                                Shop Now
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container  p-5">
+            <div class="text-start mb-sm-2 mb-lg-4">
+                <h1>Our Products</h1>
+                <p>Lorem ipsum dolor uisquam aliquam ex quo nobis quis est dolorem! Repellendus, accusantium numquam
+                    Autem quos corrupad.</p>
+            </div>
+            <div class="row g-sm-1 g-lg-4">
+                <div class="col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-1.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm  rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-2.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm  rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-3.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-4.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-sm-1 g-lg-4 mt-1">
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-5.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm  rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-6.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm  rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-7.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-3">
+                    <div class="card border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="img/product-8.jpg" class="rounded-0 card-img-top" alt="...">
+                            <button class="btn btn-danger position-absolute top-0 start-0 m-2">New</button>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Fresh Tomato</h4>
+                            <p class="card-text">PKR 560</p>
+                            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-cart-shopping"></i>Add cart</button>
+                                <button type="button" class="btn btn-outline-success p-2"><i
+                                        class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center m-4">
+                <button type="button" class="btn btn-success px-3 rounded-5">
+                    Buy More Products
+                </button>
+            </div>
+        </div>
+
+        <div class="container-fluid bg-success p-2">
+            <div class="row p-lg-5 p-sm-3">
+                <div class="col-12 col-lg-8">
+                    <div class="text-white px-5">
+                        <h1 class="card-title mb-3">Visit Our Firm</h1>
+                        <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur est eius
+                            doloremque reprehenderit, voluptate molestiae labore! Illum exercitationem veritatis nobis
+                            recusandae quod, sunt itaque iste in labore molestias, quos optio!</p>
+
+                    </div>
+
+                </div>
+                <div class="col-12 col-lg-4 pt-sm-3 d-flex flex-row justify-content-center align-items-center">
+                    <button type="button" class=" btn btn-danger rounded-5 px-4 ">
+                        Visit Now
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container-fluid bg-info-subtle p-5 ">
+            <div class=" text-center">
+                <h1>Customer Review</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui molestias commodi, nulla.</p>
+            </div>
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center align-items-center g-3 p-5">
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-white p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(76, 236, 76);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-1.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-success text-light p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(240, 14, 14);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-2.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center ">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-white p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(76, 236, 76);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-3.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center align-items-center g-3 p-5">
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-white p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(76, 236, 76);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-4.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center ">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-success text-light p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(240, 14, 14);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-1.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center ">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card position-relative bg-white p-3 border-0 rounded-0">
+                                    <i class="fa-solid fa-quote-left fa-3x position-absolute top-0 start-0 translate-middle-y ms-3"
+                                        style="color: rgb(76, 236, 76);"></i>
+                                    <div class="card-body">
+                                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                            Doloremque aspernatur mollitia perspiciatis tempora.</p>
+                                        <div class="d-flex gap-4 align-content-center ">
+                                            <img src="img/testimonial-3.jpg" alt="img" class="rounded-circle h-25 w-25">
+                                            <div class="d-flex flex-column justify-content-center">
+                                                <h5 class=" m-0">Client Name</h5>
+                                                <p class=" m-0">location</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="text-center mt-3">
+                    <button class="btn" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <i class="fa-solid fa-chevron-left rounded-circle p-3 border border-black"></i>
+                    </button>
+                    <button class="btn " type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <i class="fa-solid fa-chevron-right rounded-circle p-3 border border-black"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container p-5">
+            <div class="text-center">
+                <h1>Latest Blog</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui molestias commodi, nulla.</p>
+            </div>
+            <div class="row justify-content-center align-items-center g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card bg-success-subtle border-0 rounded-0">
+                        <img class="card-img-top rounded-0" src="img/blog-1.jpg" alt="Title" />
+                        <div class="card-body">
+                            <h5 class="card-title pb-3">Latest Blog sections according to the
+                                provided image.</h5>
+                            <p><i class="fa-solid fa-user" style="color: rgb(36, 209, 59);"></i> views &nbsp;&nbsp; <i
+                                    class="fa-solid fa-calendar-days" style="color: rgb(36, 209, 59);"></i> 20Dec2025
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card bg-success-subtle border-0 rounded-0">
+                        <img class="card-img-top rounded-0" src="img/blog-2.jpg" alt="Title" />
+                        <div class="card-body">
+                            <h5 class="card-title pb-3">Latest Blog sections according to the
+                                provided image.</h5>
+                            <p><i class="fa-solid fa-user" style="color: rgb(36, 209, 59);"></i> views &nbsp;&nbsp; <i
+                                    class="fa-solid fa-calendar-days" style="color: rgb(36, 209, 59);"></i> 20Dec2025
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card bg-success-subtle border-0 rounded-0">
+                        <img class="card-img-top rounded-0" src="img/blog-3.jpg" alt="Title" />
+                        <div class="card-body">
+                            <h5 class="card-title pb-3">Latest Blog sections according to the
+                                provided image.</h5>
+                            <p><i class="fa-solid fa-user" style="color: rgb(36, 209, 59);"></i> views &nbsp;&nbsp; <i
+                                    class="fa-solid fa-calendar-days" style="color: rgb(36, 209, 59);"></i> 20Dec2025
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+        <footer class="container-fluid bg-black text-light px-5 pt-5">
+            <div class="container g-3">
+                <div class="row">
+                    <div class="col-12 col-md-3">
+                        <div class="p-3 ">
+                            <h3 class="fw-bolder"><span style="color: rgb(8, 241, 59);">F</span><span
+                                    style="color: rgb(244, 68, 15);">OO</span><span
+                                    style="color: rgb(8, 241, 59);">DY</span></h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperio veniam audantium sint.
+                            </p>
+                            <div>
+                                <a href="#" class="me-1"><i
+                                        class="fa-brands fa-facebook border border-white p-2 rounded-circle"
+                                        style="color: white;"></i></a>
+                                <a href="#" class="me-1"><i
+                                        class="fa-brands fa-whatsapp border border-white p-2 rounded-circle"
+                                        style="color: white;"></i></a>
+                                <a href="#" class="me-1"><i
+                                        class="fa-brands fa-twitter border border-white p-2 rounded-circle"
+                                        style="color: white;"></i></a>
+                                <a href="#" class="me-1"><i
+                                        class="fa-brands fa-linkedin border border-white p-2 rounded-circle"
+                                        style="color: white;"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="p-3 ">
+                            <h4>Address</h4>
+                            <p><i class="fa fa-location"></i> 35building main road Lahore</p>
+                            <p><i class="fa fa-envelope me-1"></i> foody@gmail.com</p>
+                            <p> <i class="fa fa-phone me-1"></i> 0300 1234567</p>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="p-3">
+                            <h3>Quick Links</h3>
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-decoration-none text-white"><i
+                                            class="fa-solid fa-chevron-right"></i> &nbsp; &nbsp;Home</a></li>
+                                <li><a href="#" class="text-decoration-none text-white"><i
+                                            class="fa-solid fa-chevron-right"></i> &nbsp; &nbsp;About Us</a></li>
+                                <li><a href="#" class="text-decoration-none text-white"><i
+                                            class="fa-solid fa-chevron-right"></i> &nbsp; &nbsp;Services</a></li>
+                                <li><a href="#" class="text-decoration-none text-white"><i
+                                            class="fa-solid fa-chevron-right"></i> &nbsp; &nbsp;Products</a></li>
+                                <li><a href="#" class="text-decoration-none text-white"><i
+                                            class="fa-solid fa-chevron-right"></i> &nbsp; &nbsp;Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <div class="p-sm-1 p-md-3 ">
+                            <h3>Newsletter</h3>
+                            <p>Subscribe to get the latest updates and blog posts.</p>
+                            <div class="form-floating mb-3 position-relative white-shadow ">
+                                <input type="email"
+                                    class="form-control text-light bg-black rounded-0  border-5 border-top-0 border-end-0 border-bottom-0 "
+                                    id="floatingInput" placeholder="name@example.com">
+                                <label for="floatingInput" class="text-white">Email address</label>
+                                <button type="button"
+                                    class=" position-absolute top-0 end-0 btn btn-success rounded-0 p-1 mt-2 me-2">
+                                    Sign up
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="ps-5 pb-4 position-relative">
+                <p class="m-0">
+                    &copy; 2025 Foody. All Rights Reserved.
+                </p>
+
+                <!-- Scroll Top Button -->
+                
+                    <a href="#top" class="position-absolute top-0 end-0 btn btn-success rounded-circle end">
+                        <i class="fa-solid fa-arrow-up"></i>
+                    </a>
+            
+            </div>
+
+        </footer>
+
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
